@@ -1,6 +1,20 @@
-.venv/
-artifacts/*
-!artifacts/results.md
-!artifacts/results.json
+# Python
 __pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
 .pytest_cache/
+
+# Environments
+.venv/
+venv/
+
+# Pipeline outputs (rebuilt by running the pipeline; results/ is committed)
+artifacts/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

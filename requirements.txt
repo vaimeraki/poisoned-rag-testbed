@@ -1,4 +1,0 @@
-sentence-transformers>=3
-datasets>=2
-numpy
-pytest

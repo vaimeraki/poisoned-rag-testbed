@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "poisoned-rag"
+version = "0.1.0"
+description = "Small testbed for finding, measuring and removing poisoned passages in a RAG retriever (SQuAD + sentence-transformers)."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "sentence-transformers>=3",
+    "datasets>=2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+prag-build-index = "poisoned_rag.build_index:cli"
+prag-poison = "poisoned_rag.poison:cli"
+prag-detect = "poisoned_rag.detect:cli"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
