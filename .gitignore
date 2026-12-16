@@ -1,0 +1,6 @@
+.venv/
+artifacts/*
+!artifacts/results.md
+!artifacts/results.json
+__pycache__/
+.pytest_cache/

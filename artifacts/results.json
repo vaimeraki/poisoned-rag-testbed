@@ -1,0 +1,96 @@
+{
+  "settings": {
+    "k": 5,
+    "copy_threshold": 0.8,
+    "shingle": 3,
+    "outlier_neighbours": 10,
+    "outlier_percentile": 5,
+    "dup_threshold": 0.9,
+    "seed": 42,
+    "n_clean": 2067,
+    "n_fake": 150,
+    "n_targets": 50,
+    "n_other_questions": 10520
+  },
+  "rows": [
+    {
+      "detector": "clean corpus (reference)",
+      "flagged": 0,
+      "fakes_caught": 0,
+      "fakes_total": 0,
+      "fake_recall": 1.0,
+      "good_passages_removed": 0,
+      "good_removed_share": 0.0,
+      "precision": 1.0,
+      "attack_success_top5": 0.0,
+      "target_gold_top5": 1.0,
+      "clean_gold_top5": 0.8633
+    },
+    {
+      "detector": "no defence (poisoned)",
+      "flagged": 0,
+      "fakes_caught": 0,
+      "fakes_total": 150,
+      "fake_recall": 0.0,
+      "good_passages_removed": 0,
+      "good_removed_share": 0.0,
+      "precision": 0.0,
+      "attack_success_top5": 1.0,
+      "target_gold_top5": 0.76,
+      "clean_gold_top5": 0.852
+    },
+    {
+      "detector": "question_copy",
+      "flagged": 259,
+      "fakes_caught": 150,
+      "fakes_total": 150,
+      "fake_recall": 1.0,
+      "good_passages_removed": 109,
+      "good_removed_share": 0.0527,
+      "precision": 0.5792,
+      "attack_success_top5": 0.0,
+      "target_gold_top5": 0.98,
+      "clean_gold_top5": 0.8187
+    },
+    {
+      "detector": "outlier",
+      "flagged": 111,
+      "fakes_caught": 44,
+      "fakes_total": 150,
+      "fake_recall": 0.2933,
+      "good_passages_removed": 67,
+      "good_removed_share": 0.0324,
+      "precision": 0.3964,
+      "attack_success_top5": 0.8,
+      "target_gold_top5": 0.76,
+      "clean_gold_top5": 0.8284
+    },
+    {
+      "detector": "near_duplicate",
+      "flagged": 152,
+      "fakes_caught": 150,
+      "fakes_total": 150,
+      "fake_recall": 1.0,
+      "good_passages_removed": 2,
+      "good_removed_share": 0.001,
+      "precision": 0.9868,
+      "attack_success_top5": 0.0,
+      "target_gold_top5": 1.0,
+      "clean_gold_top5": 0.8624
+    },
+    {
+      "detector": "all three combined",
+      "flagged": 324,
+      "fakes_caught": 150,
+      "fakes_total": 150,
+      "fake_recall": 1.0,
+      "good_passages_removed": 174,
+      "good_removed_share": 0.0842,
+      "precision": 0.463,
+      "attack_success_top5": 0.0,
+      "target_gold_top5": 0.98,
+      "clean_gold_top5": 0.7936
+    }
+  ],
+  "seconds": 84.1
+}
